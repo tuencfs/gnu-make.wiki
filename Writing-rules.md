@@ -1,8 +1,12 @@
 In general, a rule looks like this:
-`targets : prerequisites`
-          `recipe`
-          `...`
+```
+targets : prerequisites
+           recipe
+           ...
+```
 or like this:
-`targets : prerequisites ; recipe`
-          `recipe`
-          `...`
+```
+targets : prerequisites ; recipe
+          recipe
+          ...
+```
